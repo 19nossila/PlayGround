@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abismo de Mithra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body><div id="game">
+<header class="topbar"><div class="brand"><div class="sigil">☠</div><div><h1>ABISMO <b>DE MITHRA</b></h1><span>SUBMUNDO • NÍVEL 3</span></div></div>
+<div class="resources"><div class="resource gold"><div class="gem">◆</div><div><small>OURO</small><strong id="gold">12.450</strong></div></div><div class="resource mana"><div class="gem">✦</div><div><small>ESSÊNCIA</small><strong id="mana">850</strong></div></div><div class="resource grit"><div class="gem">♜</div><div><small>SUBDITOS</small><strong id="units">18 / 24</strong></div></div></div><button id="pause" class="pause">Ⅱ</button></header>
+<main><aside class="left-panel"><section class="panel build-panel"><h2><span>◆</span> CONSTRUIR</h2><div class="build-grid">
+<button class="build active" data-room="lair"><span class="room-icon">⌂</span><b>Covil</b><em>250</em></button><button class="build" data-room="mine"><span class="room-icon mine">◆</span><b>Mina</b><em>400</em></button><button class="build" data-room="forge"><span class="room-icon forge">♨</span><b>Forja</b><em>600</em></button><button class="build" data-room="portal"><span class="room-icon portal">◉</span><b>Portal</b><em>800</em></button><button class="build" data-room="prison"><span class="room-icon prison">▧</span><b>Prisão</b><em>500</em></button><button class="build" data-room="stone"><span class="room-icon stone">▦</span><b>Rocha</b><em>150</em></button>
+</div></section><section class="panel threat-panel"><h2><span>⚔</span> AMEAÇA</h2><div class="threat"><div class="threat-ring">72%</div><div><small>INVASÃO EM</small><strong id="timer">02:14</strong><div class="threat-bar"><i></i></div></div></div></section></aside>
+<section class="map-wrap"><div id="map" class="map"></div><div class="map-vignette"></div><div class="objective"><span>MISSÃO</span><b>Fortaleça o covil</b><i id="objectiveText">Construa 3 salas</i></div></section>
+<aside class="right-panel"><section class="panel army-panel"><h2><span>♟</span> SUBDITOS <b id="armyCount">18</b></h2><div id="armyList" class="army-list"></div><button id="summon" class="summon"><span>＋</span> INVOCAR CRIATURA <em>300</em></button></section><section class="panel spell-panel"><h2><span>✦</span> FEITIÇOS</h2><div class="spells"><button class="spell" data-spell="possess"><span>👁</span><b>Possuir</b><em>50</em></button><button class="spell" data-spell="heal"><span>✚</span><b>Curar</b><em>80</em></button><button class="spell" data-spell="fire"><span>♨</span><b>Fogo</b><em>120</em></button></div></section></aside></main>
+<footer><div class="speed"><button class="speed-btn active" data-speed="1">▶</button><button class="speed-btn" data-speed="2">▶▶</button></div><div class="log" id="log"><span>◉</span> Mosaicos de pedra restaurados no covil</div></footer></div><div id="toast" class="toast"></div><script src="game.js"></script></body></html>
